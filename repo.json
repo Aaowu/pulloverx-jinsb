@@ -1,12 +1,12 @@
 {
  "name": "PullOver Pro 中文版",
- "description": "PullOver Pro for jinsb，设置页中文。原作 c1d3r / Jond_ie。",
+ "description": "PullOver Pro for jinsb，设置页中文。",
  "packages": [
   {
    "id": "com.johndie.pulloverpro",
    "name": "PullOver Pro",
    "version": "1.0.8.1",
-   "author": "c1d3r, Jond_ie（中文设置版）",
+   "author": "c1d3r",
    "description": "从屏幕边缘的把手，把一个 app 拉到当前 app 上面悬浮使用。",
    "section": "System",
    "file": "packages/com.johndie.pulloverpro-1.0.8.1.json",
