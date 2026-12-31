@@ -1,5 +1,5 @@
 # PullOver-X 中文源
 
-这是给 jinsb 的 JavaScript 源插件。源索引在 `repo.json`，可以直接把仓库的 `repo.json` 地址添加到 jinsb。
+这是给 jinsb 使用的 PullOver-X 中文源，源索引在 `repo.json`。
 
-当前版本提供悬浮手柄、轻点开关、拖动展开、中文快速切换面板、分页应用列表和应用启动。应用列表走 `LSApplicationWorkspace`，交互走 jinsb 的 `UIApplication sendEvent:` 桥接，不创建额外 UIWindow，也不使用原版的原生私有注入链。
+2.2 使用参考版的胶囊手柄和侧边最近应用栏。点按应用会交给宿主的 PullOver-X 原生模块，在悬浮小窗中打开。宿主需要已内置该原生模块，独立添加源不会单独提供小窗托管能力。

@@ -5,12 +5,12 @@
   {
    "id": "com.mlgm.pulloverx.jinsb",
    "name": "PullOver-X 中文版",
-   "version": "2.1",
+   "version": "2.2",
    "author": "jinsb adaptation",
    "description": "中文侧边手柄、快速切换列表和悬浮小窗托管。需要使用包含 PullOver-X 原生托管模块的 jinsb 版本。",
    "section": "界面",
-   "file": "packages/com.mlgm.pulloverx.jinsb-2.1.json",
-   "sha256": "ddfabb1cc1d8410b86f338ee15019f57083854f9f51b4d09dbe6af44eaf5de1c"
+   "file": "packages/com.mlgm.pulloverx.jinsb-2.2.json",
+   "sha256": "4d69934e4626787763b0a20a2211a7e1ae50120f5459f86edcabe3487dcb06f5"
   }
  ],
  "icon": "icon.png"
