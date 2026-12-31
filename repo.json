@@ -1,17 +1,16 @@
 {
- "name": "PullOver-X 中文源",
- "description": "适配 jinsb 的 PullOver-X 悬浮小窗版",
+ "name": "PullOver Pro 中文版",
+ "description": "PullOver Pro for jinsb，设置页中文。原作 c1d3r / Jond_ie。",
  "packages": [
   {
-   "id": "com.mlgm.pulloverx.jinsb",
-   "name": "PullOver-X 中文版",
-   "version": "2.2",
-   "author": "jinsb adaptation",
-   "description": "中文侧边手柄、快速切换列表和悬浮小窗托管。需要使用包含 PullOver-X 原生托管模块的 jinsb 版本。",
-   "section": "界面",
-   "file": "packages/com.mlgm.pulloverx.jinsb-2.2.json",
-   "sha256": "4d69934e4626787763b0a20a2211a7e1ae50120f5459f86edcabe3487dcb06f5"
+   "id": "com.johndie.pulloverpro",
+   "name": "PullOver Pro",
+   "version": "1.0.8.1",
+   "author": "c1d3r, Jond_ie（中文设置版）",
+   "description": "从屏幕边缘的把手，把一个 app 拉到当前 app 上面悬浮使用。",
+   "section": "System",
+   "file": "packages/com.johndie.pulloverpro-1.0.8.1.json",
+   "sha256": "64f27c6a58883fe3f7e18352944092d51ed39a679a1f0856d0d4a0ef31e252c8"
   }
- ],
- "icon": "icon.png"
+ ]
 }

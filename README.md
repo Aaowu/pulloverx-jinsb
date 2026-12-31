@@ -1,5 +1,5 @@
-# PullOver-X 中文源
+# PullOver Pro for jinsb（中文设置版）
 
-这是给 jinsb 使用的 PullOver-X 中文源，源索引在 `repo.json`。
+jinsb 源地址：`https://raw.githubusercontent.com/Aaowu/pulloverx-jinsb/main/`
 
-2.2 使用参考版的胶囊手柄和侧边最近应用栏。点按应用会交给宿主的 PullOver-X 原生模块，在悬浮小窗中打开。宿主需要已内置该原生模块，独立添加源不会单独提供小窗托管能力。
+基于 Jond-ie/jinsb-repo 的 PullOverPro 1.0.8，仅将设置页面与提示文字译为中文。原作 c1d3r / Jond_ie，GPL-3.0。
