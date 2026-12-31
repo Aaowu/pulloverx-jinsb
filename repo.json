@@ -10,7 +10,7 @@
    "description": "中文悬浮手柄、分页应用面板和应用启动。使用 LSApplicationWorkspace 读取已安装应用，运行在 SpringBoard，不创建额外窗口。",
    "section": "界面",
    "file": "packages/com.mlgm.pulloverx.jinsb-1.3.json",
-   "sha256": "e55fb84ec77cd65d6918be643464ec33e7ac1045f3aa75e8e7d865c5c56f4754"
+   "sha256": "7b67a7f260812a05368ac57e25823919da10e628542558d763be7816998d097b"
   }
  ],
  "icon": "icon.png"
