@@ -5,12 +5,12 @@
   {
    "id": "com.mlgm.pulloverx.jinsb",
    "name": "PullOver-X 中文版",
-   "version": "1.2",
+   "version": "1.3",
    "author": "jinsb adaptation",
-   "description": "悬浮手柄、中文快速切换面板和应用启动。等待主屏幕视图就绪后自动挂载，不创建额外窗口。运行在 SpringBoard，不需要原生注入。",
+   "description": "中文悬浮手柄、分页应用面板和应用启动。使用 LSApplicationWorkspace 读取已安装应用，运行在 SpringBoard，不创建额外窗口。",
    "section": "界面",
-   "file": "packages/com.mlgm.pulloverx.jinsb-1.2.json",
-   "sha256": "d1517b4ac7d61d3b9804f7bfc1089c1f9c2259cb5f314c4a7a8591956f529d22"
+   "file": "packages/com.mlgm.pulloverx.jinsb-1.3.json",
+   "sha256": "e55fb84ec77cd65d6918be643464ec33e7ac1045f3aa75e8e7d865c5c56f4754"
   }
  ],
  "icon": "icon.png"
